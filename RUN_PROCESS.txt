@@ -1,0 +1,16 @@
+Step-by-Step Guide for Running Notebooks and Uploading Data in Google Colab
+Step 1: Access Google Colab and Sign In
+Go to Google Colab.
+Sign in with your Google account if you haven’t already.
+Step 2: Open the DMAH_40 Notebook
+In Google Colab, click on File in the top menu.
+Select Open notebook.
+In the dialog box, click on the Upload tab.
+Upload the DMAH_40 notebook from your computer.
+Step 3: Upload Dataset for DMAH_40
+On the left sidebar in Google Colab, click on the Files tab (the folder icon).
+Click on the Upload icon (an upward arrow) to upload files.
+Upload the dataset iwib5gnet_v0 for DMAH_40.
+Step 4: Run All Cells for DMAH_40
+After uploading the dataset, find the section of the notebook related to DMAH_40.
+Click on the Play button next to the relevant cells or press Shift + Enter to run them.
